@@ -7,7 +7,7 @@
 A multimodal fake news detection method based on news element modeling and evidence reasoning, featuring dual-pathway architecture and Mixture-of-Experts fusion.
 
 ## Architecture
-
+![Framework Architecture](framework.png)
 ```
 
 ### Two Pathways
